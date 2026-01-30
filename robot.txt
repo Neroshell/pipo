@@ -1,0 +1,10 @@
+# robots.txt for Betpipo website
+# Allow all major search engines to index public pages
+
+User-agent: *
+Allow: /
+
+
+# Provide sitemap location for faster indexing
+Sitemap: https://www.xn--betppo-ewa.com/sitemap.xml
+
