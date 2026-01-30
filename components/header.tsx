@@ -1,37 +1,39 @@
-import Image from "next/image"
 import Link from "next/link"
+import Image from "next/image"
 
 export default function Header() {
-  const affiliateLink = "https://www.affiliatepipo5.com/affiliates/?btag=2512890_l369512"
-
   return (
-    <header className="py-5 border-b border-primary/10">
+    <header>
       <div className="container">
-        <div className="flex justify-between items-center flex-wrap gap-4">
-          <div className="w-[25%] min-w-[150px]">
-            <Image
-              src="/images/betpipo-logo.svg"
-              alt="betpipo-logo"
-              width={200}
-              height={50}
-              className="w-full h-auto"
-            />
+        <div className="header-content">
+          <div className="logo">
+            <Link href="/">
+              <Image
+                src="/images/betpipo-logo.svg"
+                alt="betpipo-logo"
+                width={200}
+                height={50}
+                priority
+              />
+            </Link>
           </div>
-          <div className="flex gap-2.5">
-            <Link
-              href={affiliateLink}
+          <div className="header-buttons">
+            <a
+              href="https://www.affiliatepipo5.com/affiliates/?btag=2512890_l369512"
               target="_blank"
-              className="px-4 py-2 md:px-10 md:py-4 bg-primary border-2 border-primary rounded-[20px] text-white text-xs font-bold no-underline transition-all duration-300 hover:bg-primary hover:text-background"
+              rel="noopener noreferrer"
+              className="btn-header btn-one"
             >
-              UYE OL
-            </Link>
-            <Link
-              href={affiliateLink}
+              ÜYE OL
+            </a>
+            <a
+              href="https://www.affiliatepipo5.com/affiliates/?btag=2512890_l369512"
               target="_blank"
-              className="px-4 py-2 md:px-10 md:py-4 bg-transparent border border-primary rounded-[20px] text-primary text-xs font-bold no-underline transition-all duration-300 hover:bg-primary hover:text-background"
+              rel="noopener noreferrer"
+              className="btn-header btn-two"
             >
-              GIRIS YAP
-            </Link>
+              GİRİŞ YAP
+            </a>
           </div>
         </div>
       </div>

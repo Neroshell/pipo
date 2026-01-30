@@ -1017,4 +1017,132 @@ footer p {
   .payment-grid {
     grid-template-columns: repeat(6, 1fr);
   }
+
+  .info-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Page Hero - for inner pages */
+.page-hero {
+  padding: 60px 0;
+  text-align: center;
+  background-image: url("/images/BG_01.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.page-hero h1 {
+  font-size: 32px;
+  color: #48ee7c;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  line-height: 1.1;
+}
+
+.page-hero p {
+  color: #b8c5d6;
+  margin-bottom: 30px;
+  line-height: 1.8;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 768px) {
+  .page-hero h1 {
+    font-size: 48px;
+  }
+}
+
+/* Page Content Section */
+.page-content {
+  padding: 60px 0;
+}
+
+.page-content h2 {
+  color: #48ee7c;
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.page-content h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.page-content p {
+  color: #b8c5d6;
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.page-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.page-content ul li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  color: #b8c5d6;
+}
+
+.page-content ul li::before {
+  content: "\2713";
+  color: #48ee7c;
+  font-weight: bold;
+}
+
+/* Info Cards */
+.info-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin: 40px 0;
+}
+
+@media (min-width: 768px) {
+  .info-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.info-card {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 255, 136, 0.1) 0%,
+    rgba(0, 255, 136, 0.05) 100%
+  );
+  border: 2px solid rgba(0, 255, 136, 0.3);
+  border-radius: 20px;
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  border-color: #48ee7c;
+  box-shadow: 0 0 30px rgba(0, 255, 136, 0.3);
+}
+
+.info-card h3 {
+  color: #48ee7c;
+  font-size: 20px;
+  margin-bottom: 15px;
+  margin-top: 0;
+}
+
+.info-card p {
+  color: #b8c5d6;
+  line-height: 1.7;
+  margin-bottom: 0;
 }
