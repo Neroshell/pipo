@@ -8,6 +8,7 @@
     "start": "npx serve ."
   },
   "dependencies": {
+    "next": "^16.1.6",
     "serve": "^14.2.1"
   }
 }
